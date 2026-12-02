@@ -1,13 +1,13 @@
 {
-    "version": "2026.9.3927.0",
+    "version": "2026.9.4083.0",
     "description": "The WARP application uses BoringTun to encrypt all the traffic from your device and send it directly to Cloudflare's edge, ensuring that no one in between is snooping on what you're doing.",
     "homepage": "https://cloudflarewarp.com/",
     "license": {
         "identifier": "Freeware",
         "url": "https://www.cloudflare.com/zh-cn/application/terms/"
     },
-    "url": "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.9.3927.0#/setup.msi_",
-    "hash": "7f3e84d21fff9d54ca799b6448424aeddaec6bea676706dd7c512040a3622976",
+    "url": "https://downloads.cloudflareclient.com/v1/download/windows/version/2026.9.4083.0#/setup.msi_",
+    "hash": "886a97433afffe0233ea61cff18d6893ebe1586df5a67db5d8075385db1e2c5e",
     "pre_install": "if (-not (is_admin)) { error 'This package requires admin privileges to install.'; break }",
     "installer": {
         "script": [
