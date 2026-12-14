@@ -1,13 +1,13 @@
 {
-    "version": "3.49.3.407",
+    "version": "3.50.0.441",
     "description": "腾讯会议",
     "homepage": "https://meeting.tencent.com/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://meeting.tencent.com/declare.html"
     },
-    "url": "https://updatecdnv6.meeting.qq.com/cos/7ae306d2309553a224789900caf70383/TencentMeeting_0300000000_3.49.3.407.publish.exe#/dl.7z",
-    "hash": "md5:7ae306d2309553a224789900caf70383",
+    "url": "https://updatecdnv6.meeting.qq.com/cos/bd0346e14e8affa2d5d99b00e622ee1b/TencentMeeting_0300000000_3.50.0.441.publish.exe#/dl.7z",
+    "hash": "md5:bd0346e14e8affa2d5d99b00e622ee1b",
     "pre_install": "Rename-Item -Path \"$dir\\`$_*\" -NewName \"$version\" -Force",
     "installer": {
         "script": [
