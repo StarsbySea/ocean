@@ -1,5 +1,5 @@
 {
-    "version": "8.12.7",
+    "version": "8.13.8",
     "description": "The Next-Gen Collaboration Suite",
     "homepage": "https://www.feishu.cn/",
     "license": {
@@ -7,8 +7,8 @@
         "url": "https://www.feishu.cn/en/terms"
     },
     "notes": "Runtime data are stored in '%APPDATA%\\LarkShell', and are not persisted by Scoop.",
-    "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/8b47b11c/Feishu-win32_ia32-8.12.7-signed.exe#/dl.7z",
-    "hash": "md5:e9f95149014fffb5fd8f4a63b6f8234c",
+    "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/fc634460/Feishu-win32_ia32-8.13.8-signed.exe#/dl.7z",
+    "hash": "md5:07298dc7571d93b5a4b919100975043a",
     "extract_to": "app",
     "shortcuts": [
         [
